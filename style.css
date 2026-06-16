@@ -1,0 +1,98 @@
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #f0f8ff; /* azul muy claro */
+  color: #333;
+}
+
+h1, h2, h3 {
+  font-family: 'Montserrat', sans-serif;
+  color: #5c97b0; /* azul Bootstrap */
+  font-weight: 700;
+}
+
+p {
+  font-size: 1.1rem;
+  line-height: 1.6;
+}
+
+/* Animaciones */
+.hover-zoom {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.hover-zoom:hover {
+  transform: scale(1.1);
+  box-shadow: 0 4px 15px rgba(0, 123, 255, 0.4);
+  border: 2px solid #446f78; /* celeste */
+}
+
+/* Navbar */
+.navbar {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 1.1rem;
+}
+/* Tipografías generales */
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #f8f9fa;
+  color: #333;
+}
+
+h1, h2, h3 {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 700;
+  color: #0d6efd; /* azul Bootstrap */
+}
+
+/* Estilo para la galería */
+.galeria-img {
+  height: 220px;          /* altura uniforme */
+  width: 100%;            /* ocupa todo el ancho de la columna */
+  object-fit: cover;      /* recorta la imagen sin deformarla */
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border-radius: 6px;
+}
+
+/* Efecto hover: sobresale */
+.galeria-img:hover {
+  transform: scale(1.05); /* zoom suave */
+  box-shadow: 0 4px 15px rgba(0, 123, 255, 0.4); /* sombra celeste */
+  border: 2px solid #0dcaf0; /* borde celeste */
+}
+
+/* Texto debajo de cada imagen */
+.img-caption {
+  text-align: center;
+  font-family: 'Poppins', sans-serif;
+  font-size: 1rem;
+  margin-top: 8px;
+  color: #0d6efd;         /* azul Bootstrap */
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+/* Efecto hover en el texto */
+.galeria-img:hover + .img-caption {
+  color: #0dcaf0;         /* cambia a celeste más intenso */
+}
+
+/* Tipografía general */
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #f8f9fa;
+  color: #333;
+}
+
+h1, h2, h3 {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 700;
+  color: #0d6efd;
+}
+
+/* Imágenes de las cards del equipo médico */
+.card-img-top {
+  height: 250px;       /* todas con la misma altura */
+  width: 100%;         /* ocupa todo el ancho de la card */
+  object-fit: cover;   /* recorta sin deformar */
+  border-radius: 6px;
+}

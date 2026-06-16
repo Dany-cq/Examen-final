@@ -1,0 +1,62 @@
+/* Fondo general en celeste suave */
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #f0f9ff;
+}
+
+/* Títulos principales */
+h1, h2 {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 700;
+  color: #0d6efd;
+}
+
+/* Secciones con caja celeste clara */
+section {
+  background-color: #e0f7fa; /* celeste claro */
+  border-radius: 12px;
+  padding: 25px;
+  margin-bottom: 35px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+/* Contenedor de video/miniatura */
+.video-box {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.video-box img {
+  width: 100%;          /* ocupa todo el ancho disponible */
+  max-width: 600px;     /* límite máximo para que no se estire demasiado */
+  height: 315px;        /* altura fija igual a las otras miniaturas */
+  object-fit: cover;    /* recorta la imagen para que mantenga proporción */
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0, 114, 255, 0.3);
+}
+
+/* Botón llamativo */
+.btn-leer {
+  background: linear-gradient(90deg, #00c6ff, #0072ff);
+  color: #fff;
+  font-weight: 700;
+  border-radius: 30px;
+  padding: 12px 28px;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 18px;
+  transition: all 0.3s ease;
+}
+
+.btn-leer:hover {
+  transform: scale(1.1);
+  box-shadow: 0 6px 20px rgba(0, 114, 255, 0.4);
+  background: linear-gradient(90deg, #0072ff, #00c6ff);
+}
+
+.btn-leer i {
+  font-size: 1.3rem;
+}
+

@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nosotros - Salud Digital</title>
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Poppins:wght@400;500&display=swap" rel="stylesheet">
+  <!-- CSS personalizado -->
+  <link rel="stylesheet" href="style.css">
+  <style>
+    /* Ajuste de imágenes al mismo tamaño */
+    .img-nosotros {
+      height: 300px;
+      object-fit: cover;
+      width: 100%;
+    }
+    /* Acordeón con celeste diferente */
+    .accordion-button {
+      background-color: #0dcaf0; /* celeste Bootstrap */
+      color: #003366; /* azul oscuro para contraste */
+      font-weight: 600;
+    }
+    .accordion-button:not(.collapsed) {
+      background-color: #66d9ff; /* celeste más claro cuando está abierto */
+      color: #003366;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav class="navbar navbar-dark bg-primary">
+      <a class="navbar-brand fw-bold" href="index.html">Inicio</a>
+    </nav>
+  </header>
+
+  <main class="container mt-5">
+    <h1 class="text-center mb-4">Quiénes Somos</h1>
+
+    <!-- Descripción general -->
+    <div class="row mb-5">
+      <div class="col-md-12">
+        <p class="lead">Somos una consultora especializada en <strong>salud digital</strong>. Ayudamos a hospitales y clínicas a modernizar sus procesos con tecnología de vanguardia.</p>
+      </div>
+    </div>
+
+    <!-- Misión y Visión con imágenes alineadas -->
+    <div class="row text-center">
+      <div class="col-md-6">
+        <img src="Hospital-moderno.jpg" class="img-fluid rounded shadow-sm img-nosotros mb-3" alt="Hospital moderno">
+        <h3 class="text-primary">Misión</h3>
+        <p>Mejorar la atención médica a través de soluciones digitales.</p>
+      </div>
+      <div class="col-md-6">
+        <img src="Equipos.jpg" class="img-fluid rounded shadow-sm img-nosotros mb-3" alt="Equipo médico">
+        <h3 class="text-primary">Visión</h3>
+        <p>Ser referentes en innovación tecnológica aplicada a la salud.</p>
+      </div>
+    </div>
+
+    <!-- Acordeón con nuevo tono celeste -->
+    <section class="mt-5">
+      <h2 class="text-center mb-4">Nuestros Valores</h2>
+      <div class="accordion" id="accordionValores">
+        <div class="accordion-item">
+          <h2 class="accordion-header" id="headingOne">
+            <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne">
+              Innovación
+            </button>
+          </h2>
+          <div id="collapseOne" class="accordion-collapse collapse show" data-bs-parent="#accordionValores">
+            <div class="accordion-body">
+              Apostamos por la innovación constante para ofrecer soluciones tecnológicas que transformen la atención médica.
+            </div>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <h2 class="accordion-header" id="headingTwo">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo">
+              Compromiso
+            </button>
+          </h2>
+          <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordionValores">
+            <div class="accordion-body">
+              Nos comprometemos con la calidad y la seguridad de los pacientes en cada proyecto que desarrollamos.
+            </div>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <h2 class="accordion-header" id="headingThree">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree">
+              Humanización
+            </button>
+          </h2>
+          <div id="collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordionValores">
+            <div class="accordion-body">
+              Creemos en una salud digital que mantenga siempre el enfoque humano y cercano al paciente.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-primary text-white text-center p-3 mt-5">
+    © 2026 Salud Digital
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
+

@@ -1,0 +1,53 @@
+/* Tipografía y fondo */
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #f8f9fa;
+}
+
+/* Títulos */
+h1, h2 {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 700;
+  color: #0d6efd;
+}
+
+/* Línea divisoria */
+.divider {
+  border-top: 2px solid #0dcaf0;
+  margin: 30px 0;
+}
+
+/* Botón llamativo con enlace */
+.btn-leer {
+  background: linear-gradient(90deg, #00c6ff, #0072ff);
+  color: #fff;
+  font-weight: 700;
+  border: none;
+  border-radius: 30px;
+  padding: 10px 25px;
+  transition: all 0.3s ease;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 1rem;
+  letter-spacing: 0.5px;
+  text-decoration: none;
+}
+
+.btn-leer:hover {
+  transform: scale(1.1);
+  box-shadow: 0 6px 20px rgba(0, 114, 255, 0.4);
+  background: linear-gradient(90deg, #0072ff, #00c6ff);
+  color: #fff;
+}
+
+.btn-leer i {
+  font-size: 1.2rem;
+}
+
+
+/* Videos embebidos */
+iframe {
+  border-radius: 8px;
+  margin-top: 15px;
+}

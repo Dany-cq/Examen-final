@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blog - Salud Digital</title>
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Poppins:wght@400;500&display=swap" rel="stylesheet">
+  <!-- CSS general -->
+  <link rel="stylesheet" href="style.css">
+  <!-- CSS específico para el blog -->
+  <link rel="stylesheet" href="style-blog.css">
+  <!-- Íconos de FontAwesome -->
+  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+</head>
+<body>
+  <header>
+    <nav class="navbar navbar-dark bg-primary">
+      <a class="navbar-brand fw-bold" href="index.html">Inicio</a>
+    </nav>
+  </header>
+
+  <main class="container mt-5">
+    <h1 class="text-center mb-4">Blog de Salud</h1>
+
+    <!-- Artículo 1 -->
+    <article class="mb-4">
+      <h2>La importancia de la telemedicina</h2>
+
+      <!-- Acordeón -->
+      <div class="accordion mb-3" id="accordionTelemedicina">
+        <div class="accordion-item">
+          <h2 class="accordion-header" id="headingTele1">
+            <button class="accordion-button bg-info text-dark fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTele1" aria-expanded="true" aria-controls="collapseTele1">
+              Beneficios principales
+            </button>
+          </h2>
+          <div id="collapseTele1" class="accordion-collapse collapse show" aria-labelledby="headingTele1" data-bs-parent="#accordionTelemedicina">
+            <div class="accordion-body">
+              Mejora la accesibilidad, reduce tiempos de espera y permite atención en zonas rurales.
+            </div>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <h2 class="accordion-header" id="headingTele2">
+            <button class="accordion-button collapsed bg-info text-dark fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTele2" aria-expanded="false" aria-controls="collapseTele2">
+              Retos actuales
+            </button>
+          </h2>
+          <div id="collapseTele2" class="accordion-collapse collapse" aria-labelledby="headingTele2" data-bs-parent="#accordionTelemedicina">
+            <div class="accordion-body">
+              Requiere infraestructura tecnológica, capacitación y regulación adecuada.
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Botón debajo -->
+      <a href="https://share.google/rxsZirCeg6XjG77mi" target="_blank" class="btn-leer">
+        <i class="fas fa-play-circle"></i> Ver video en YouTube
+      </a>
+    </article>
+    <div class="divider"></div>
+
+    <!-- Artículo 2 -->
+    <article class="mb-4">
+      <h2>Historia clínica electrónica</h2>
+
+      <div class="accordion mb-3" id="accordionHistoria">
+        <div class="accordion-item">
+          <h2 class="accordion-header" id="headingHist1">
+            <button class="accordion-button bg-info text-dark fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#collapseHist1" aria-expanded="true" aria-controls="collapseHist1">
+              Ventajas
+            </button>
+          </h2>
+          <div id="collapseHist1" class="accordion-collapse collapse show" aria-labelledby="headingHist1" data-bs-parent="#accordionHistoria">
+            <div class="accordion-body">
+              Seguridad de datos, acceso rápido y mejor coordinación entre profesionales.
+            </div>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <h2 class="accordion-header" id="headingHist2">
+            <button class="accordion-button collapsed bg-info text-dark fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#collapseHist2" aria-expanded="false" aria-controls="collapseHist2">
+              Desafíos
+            </button>
+          </h2>
+          <div id="collapseHist2" class="accordion-collapse collapse" aria-labelledby="headingHist2" data-bs-parent="#accordionHistoria">
+            <div class="accordion-body">
+              Costos de implementación y necesidad de interoperabilidad entre sistemas.
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <a href="https://share.google/4061pxtRq8NDUx08h" target="_blank" class="btn-leer">
+        <i class="fas fa-play-circle"></i> Ver video en YouTube
+      </a>
+    </article>
+    <div class="divider"></div>
+
+    <!-- Artículo 3 -->
+    <article class="mb-4">
+      <h2>Monitoreo remoto de pacientes</h2>
+
+      <div class="accordion mb-3" id="accordionMonitoreo">
+        <div class="accordion-item">
+          <h2 class="accordion-header" id="headingMon1">
+            <button class="accordion-button bg-info text-dark fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#collapseMon1" aria-expanded="true" aria-controls="collapseMon1">
+              Aplicaciones
+            </button>
+          </h2>
+          <div id="collapseMon1" class="accordion-collapse collapse show" aria-labelledby="headingMon1" data-bs-parent="#accordionMonitoreo">
+            <div class="accordion-body">
+              Seguimiento de signos vitales, alertas tempranas y control de tratamientos.
+            </div>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <h2 class="accordion-header" id="headingMon2">
+            <button class="accordion-button collapsed bg-info text-dark fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#collapseMon2" aria-expanded="false" aria-controls="collapseMon2">
+              Beneficios
+            </button>
+          </h2>
+          <div id="collapseMon2" class="accordion-collapse collapse" aria-labelledby="headingMon2" data-bs-parent="#accordionMonitoreo">
+            <div class="accordion-body">
+              Mejora la adherencia a tratamientos y brinda tranquilidad a familiares.
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <a href="https://share.google/RzGIy2wiwaZQNx2a8" target="_blank" class="btn-leer">
+        <i class="fas fa-play-circle"></i> Ver video en YouTube
+      </a>
+    </article>
+    <div class="divider"></div>
+
+    <!-- Artículo 4 -->
+    <article class="mb-4">
+      <h2>Innovación en salud digital</h2>
+
+      <div class="accordion mb-3" id="accordionInnovacion">
+        <div class="accordion-item">
+          <h2 class="accordion-header" id="headingInn1">
+            <button class="accordion-button bg-info text-dark fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#collapseInn1" aria-expanded="true" aria-controls="collapseInn1">
+              Inteligencia Artificial
+            </button>
+          </h2>
+          <div id="collapseInn1" class="accordion-collapse collapse show" aria-labelledby="headingInn1" data-bs-parent="#accordionInnovacion">
+            <div class="accordion-body">
+              IA para diagnósticos más precisos y análisis predictivo.
+            </div>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <h2 class="accordion-header" id="headingInn2">
+            <button class="accordion-button collapsed bg-info text-dark fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#collapseInn2" aria-expanded="false" aria-controls="collapseInn2">
+              Big Data
+            </button>
+          </h2>
+          <div id="collapseInn2" class="accordion-collapse collapse" aria-labelledby="headingInn2" data-bs-parent="#accordionInnovacion">
+            <div class="accordion-body">
+              Permite personalizar tratamientos y mejorar la prevención.
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <a href="https://share.google/GGR2LQ5iU9OBO527w" target="_blank" class="btn-leer">
+        <i class="fas fa-play-circle"></i> Ver video en YouTube
+      </a>
+    </article>
+  </main>
+
+  <footer class="bg-primary text-white text-center p-3 mt-5">
+    © 2026 Salud Digital
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
